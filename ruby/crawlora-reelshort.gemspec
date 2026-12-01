@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-reelshort"
   spec.version = Crawlora::Reelshort::VERSION
   spec.summary = "ReelShort API client for Crawlora (11 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted ReelShort API. Covers title discovery, search, movie details, new releases, and public Fandom articles across 11 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted ReelShort API. Access title discovery, search, movie details, new releases, and public Fandom articles. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
